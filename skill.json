@@ -1,0 +1,24 @@
+{
+  "name": "Kobemambaskill",
+  "version": "1.0.0",
+  "description": "Portable Chinese /kobe meme generator for agent skills, plain LLM prompts, local CLI use, and bot integrations.",
+  "command": "/kobe <text>",
+  "entrypoints": {
+    "agent_skill": "SKILL.md",
+    "plain_prompt": "PROMPT.md",
+    "python_cli": "scripts/kobe.py",
+    "python_function": "scripts.kobe.generate_kobe_meme"
+  },
+  "runtime": {
+    "python": ">=3.9",
+    "dependencies": []
+  },
+  "safety": [
+    "no insults toward real deceased people",
+    "no real accident detail consumption",
+    "no racial hatred",
+    "no personal attacks against real people",
+    "no encouragement of harm to self or others",
+    "dangerous, illegal, self-harm, or hateful input gets a short refusal or safe turn"
+  ]
+}

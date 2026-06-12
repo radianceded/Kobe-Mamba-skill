@@ -1,11 +1,17 @@
 ---
 name: Kobemambaskill
-description: Generate short Chinese Kobe/Mamba/basketball-style abstract memes for the /kobe command. Use when the user writes /kobe followed by ordinary life, study, code, or complaint text.
+description: Portable Chinese meme-writing skill for turning /kobe input into short Kobe/Mamba/basketball-style abstract jokes. Use in any agent that supports SKILL.md or manually copy the rules into an assistant prompt.
 ---
 
 # Kobemambaskill
 
 When the user message starts with `/kobe`, rewrite the remaining text into a short, deadpan Kobe / Mamba / basketball meme.
+
+This skill is platform-neutral. It can run as:
+
+- A `SKILL.md` skill in agents that support skill directories.
+- A copied prompt from `PROMPT.md` in any LLM chat tool.
+- A local Python command via `scripts/kobe.py`.
 
 Output only the joke body. Do not add explanations, headings, markdown, advice, or moral lessons.
 
